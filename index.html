@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+  <meta charset="UTF-8">
+  <title>Išmanių namų valdymas</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <h1>Išmanių namų valdymas</h1>
+  <div class="status">
+    Sistemos laikas: <span id="time-now">--:--</span>
+  </div>
+</header>
+
+<main class="container">
+  <section class="panel">
+    <h2>Scenarijai</h2>
+    <button id="evening-scene">Vakaro režimas</button>
+    <p class="hint">
+      Paspaudus „Vakaro režimas“, svetainė ir virtuvė įjungiamos ir pašildomos,
+      miegamasis atvesinamas - paruošiamas miegui.
+    </p>
+  </section>
+
+  <section class="rooms">
+
+    <!-- Svetainė -->
+    <article class="room-card">
+      <h3>Svetainė</h3>
+
+      <div class="row">
+        <span>Apšvietimas</span>
+        <label>
+          <input type="checkbox" class="light-toggle" checked>
+          Įjungta
+        </label>
+      </div>
+
+      <div class="row">
+        <span>Temperatūra</span>
+        <div>
+          <span class="temp-value">22 °C</span><br>
+          <input type="range" min="16" max="26" step="0.5" value="22" class="temp-slider">
+        </div>
+      </div>
+    </article>
+
+    <!-- Miegamasis -->
+    <article class="room-card">
+      <h3>Miegamasis</h3>
+
+      <div class="row">
+        <span>Apšvietimas</span>
+        <label>
+          <input type="checkbox" class="light-toggle" checked>
+          Išjungta
+        </label>
+      </div>
+
+      <div class="row">
+        <span>Temperatūra</span>
+        <div>
+          <span class="temp-value">20 °C</span><br>
+          <input type="range" min="16" max="26" step="0.5" value="20" class="temp-slider">
+        </div>
+      </div>
+    </article>
+
+    <!-- Virtuvė -->
+    <article class="room-card">
+      <h3>Virtuvė</h3>
+
+      <div class="row">
+        <span>Apšvietimas</span>
+        <label>
+          <input type="checkbox" class="light-toggle">
+          Įjungta
+        </label>
+      </div>
+
+      <div class="row">
+        <span>Temperatūra</span>
+        <div>
+          <span class="temp-value">21 °C</span><br>
+          <input type="range" min="16" max="26" step="0.5" value="21" class="temp-slider">
+        </div>
+      </div>
+    </article>
+  </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
